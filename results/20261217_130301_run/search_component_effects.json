@@ -1,0 +1,18 @@
+{
+  "distance_metric": {
+    "Kendall": 0.255874,
+    "Spearman": 0.254046,
+    "Pearson": 0.239006
+  },
+  "risk_measure": {
+    "CVaR": 0.253454,
+    "Std Dev": 0.253317,
+    "CDaR": 0.242154
+  },
+  "linkage_method": {
+    "Average": 0.27332,
+    "Complete": 0.270582,
+    "Single": 0.230918,
+    "Ward": 0.223747
+  }
+}

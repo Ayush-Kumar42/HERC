@@ -1,0 +1,107 @@
+{
+  "run_id": "20261217_130301_run",
+  "command": "run",
+  "started": "2026-12-17T13:03:01",
+  "config_file": "configs/full_history.json",
+  "n_assets": 13,
+  "dropped_low_coverage": [
+    "1000CATTRY",
+    "ADAJPY",
+    "BNBJPY",
+    "BTCJPY",
+    "CTRY",
+    "DOGEJPY",
+    "ENATRY",
+    "ETHJPY",
+    "HYPERTRY",
+    "LINKJPY",
+    "MUBARAKTRY",
+    "PENGUTRY",
+    "SOLJPY",
+    "SPKTRY",
+    "USDCTRY",
+    "USDTCOP",
+    "XRPJPY"
+  ],
+  "n_observations": 55218,
+  "sample_start": "2024-01-01T00:15:00",
+  "sample_end": "2025-07-29T04:30:00",
+  "best_combination": "Spearman+Std Dev+Complete",
+  "best_test_sharpe": 0.291558,
+  "n_combinations": 37,
+  "baseline_comparison": {
+    "best": "Spearman+Std Dev+Complete",
+    "best_mean": 0.29155791332997877,
+    "equal_weighted_mean": 0.2359324610774234,
+    "t_stat": 1.1380157288406667,
+    "p_value": 0.25541180416052434,
+    "significant_5pct": false
+  },
+  "component_effects": {
+    "distance_metric": {
+      "Kendall": 0.255874,
+      "Spearman": 0.254046,
+      "Pearson": 0.239006
+    },
+    "risk_measure": {
+      "CVaR": 0.253454,
+      "Std Dev": 0.253317,
+      "CDaR": 0.242154
+    },
+    "linkage_method": {
+      "Average": 0.27332,
+      "Complete": 0.270582,
+      "Single": 0.230918,
+      "Ward": 0.223747
+    }
+  },
+  "selection_method": "Pearson+Ward",
+  "selected_fold": 252,
+  "selected_cluster_id": 4,
+  "selected_avg_intra_dist": 0.19355915871626364,
+  "selected_coins": [
+    "AVAXTRY",
+    "BONKTRY",
+    "PEPETRY",
+    "SOLTRY",
+    "XRPTRY"
+  ],
+  "price_band": 10.0,
+  "cluster_median_price": 20.416,
+  "price_similar_coins": [
+    "XRPTRY"
+  ],
+  "price_removed_coins": [
+    "AVAXTRY",
+    "BONKTRY",
+    "PEPETRY",
+    "SOLTRY"
+  ],
+  "ranking_combination": "Spearman+Std Dev+Complete",
+  "folds": 916,
+  "top_assets": {
+    "USDTTRY": 0.2628,
+    "USDTBRL": 0.2308,
+    "USDTARS": 0.193,
+    "BTCTRY": 0.0541,
+    "ETHTRY": 0.0403
+  },
+  "consistent_assets": [
+    "USDTTRY",
+    "USDTBRL",
+    "USDTARS",
+    "BTCTRY",
+    "ETHTRY",
+    "XRPTRY",
+    "ATMTRY",
+    "BARTRY",
+    "ASRTRY",
+    "SOLTRY",
+    "AVAXTRY",
+    "PEPETRY",
+    "BONKTRY"
+  ],
+  "gap_optimal_k": 12,
+  "elapsed_seconds": 95.2,
+  "finished": "2026-12-17T13:04:34"
+}

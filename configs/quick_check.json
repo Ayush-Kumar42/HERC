@@ -1,0 +1,8 @@
+{
+  "max_folds": 3,
+  "distances": ["Pearson", "Spearman"],
+  "risk_measures": ["CVaR"],
+  "linkages": ["Ward"],
+  "gap_refs": 5,
+  "make_plots": false
+}

@@ -1,0 +1,9 @@
+# HERC pipeline. Needs its own environment: skfolio requires numpy 2.x, while the
+# backend pins numpy 1.23 for the trained PPO model.
+skfolio>=1.17
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+joblib
+matplotlib
+seaborn

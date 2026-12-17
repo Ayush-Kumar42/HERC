@@ -1,0 +1,11 @@
+{
+  "min_coverage": 0.9,
+  "train_size": 252,
+  "test_size": 60,
+  "distances": ["Pearson", "Spearman", "Kendall"],
+  "risk_measures": ["CVaR", "CDaR", "Std Dev"],
+  "linkages": ["Single", "Complete", "Average", "Ward"],
+  "selection_distance": "Pearson",
+  "selection_linkage": "Ward",
+  "price_band": 10.0
+}

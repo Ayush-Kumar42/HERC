@@ -1,0 +1,41 @@
+{
+  "prices_file": "data/merged_crypto_data.csv",
+  "time_column": "Open Time",
+  "asset_column": "cryptocoin",
+  "price_column": "Close",
+  "min_coverage": 0.0,
+  "train_size": 252,
+  "test_size": 60,
+  "max_folds": 0,
+  "distances": [
+    "Pearson",
+    "Spearman",
+    "Kendall"
+  ],
+  "risk_measures": [
+    "CVaR",
+    "CDaR",
+    "Std Dev"
+  ],
+  "linkages": [
+    "Single",
+    "Complete",
+    "Average",
+    "Ward"
+  ],
+  "include_equal_weighted": true,
+  "objective": "test_sharpe",
+  "n_jobs": -1,
+  "selection_distance": "Pearson",
+  "selection_linkage": "Ward",
+  "selection_use_best": false,
+  "min_cluster_size": 3,
+  "price_band": 10.0,
+  "consistency_threshold": 0.75,
+  "gap_max_k": 12,
+  "gap_refs": 20,
+  "seed": 42,
+  "results_dir": "results",
+  "export_dir": "exports",
+  "make_plots": true
+}
